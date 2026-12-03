@@ -1,0 +1,117 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-paper: #FFF4DC;
+  --bg-card: #FFFDF7;
+  --bg-muted: #F3E3C3;
+  --ink: #14110F;
+  --marigold: #FFB000;
+  --chili: #FF4B2B;
+  --leaf: #17A34A;
+  --sky: #5CC8FF;
+  --beetroot: #E8467C;
+}
+
+@layer base {
+  html {
+    font-family: 'DM Sans', system-ui, sans-serif;
+    background-color: var(--bg-paper);
+    color: var(--ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+    letter-spacing: -0.025em;
+  }
+
+  *:focus-visible {
+    outline: 3px solid #14110F;
+    outline-offset: 2px;
+    box-shadow: 0 0 0 5px #FFB000;
+  }
+}
+
+/* Subtle warm paper grain overlay */
+.bg-grain {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+}
+
+/* Marquee animation */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+/* Neo-brutalist card lift */
+.brutal-card {
+  border: 2.5px solid #14110F;
+  box-shadow: 6px 6px 0px #14110F;
+  transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.brutal-card-interactive:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 8px 8px 0px #14110F;
+}
+
+.brutal-btn {
+  border: 2.5px solid #14110F;
+  box-shadow: 4px 4px 0px #14110F;
+  transition: transform 120ms ease, box-shadow 120ms ease, background-color 120ms ease;
+}
+
+.brutal-btn:hover:not(:disabled) {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #14110F;
+}
+
+.brutal-btn:active:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px #14110F;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F3E3C3;
+  border-left: 2px solid #14110F;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #FFB000;
+  border: 2px solid #14110F;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-marquee {
+    animation: none;
+  }
+  .brutal-card,
+  .brutal-btn {
+    transition: none;
+  }
+}

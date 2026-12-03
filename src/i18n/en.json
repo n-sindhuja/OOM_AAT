@@ -1,0 +1,53 @@
+{
+  "brand": "Sakti Sahayak",
+  "tagline": "Smart Mandi Net Realisation Engine",
+  "nav": {
+    "home": "Home",
+    "dashboard": "Farmer Desk",
+    "createLot": "Sell / New Lot",
+    "prices": "Mandi Prices",
+    "netEngine": "Net Engine",
+    "buyerPortal": "Buyer Portal",
+    "negotiations": "Offers",
+    "logistics": "Track & Pay",
+    "fpo": "FPO Pool",
+    "intelligence": "Market Intel"
+  },
+  "roles": {
+    "farmer": "Farmer",
+    "fpo": "FPO Lead",
+    "buyer": "Verified Buyer"
+  },
+  "common": {
+    "perQuintal": "/qtl",
+    "quintals": "qtl",
+    "verifiedBuyer": "Verified Buyer",
+    "netValue": "Expected Net Value",
+    "grossPrice": "Gross Sale Price",
+    "charges": "Mandi Charges",
+    "transport": "Transport & Storage",
+    "confidence": "Confidence",
+    "createLotCta": "Create New Lot",
+    "viewDetails": "View Details",
+    "accept": "Accept",
+    "counter": "Counter",
+    "reject": "Reject",
+    "voiceHint": "Tap mic to speak crop, quantity & village"
+  },
+  "landing": {
+    "badge": "SMART INDIA HACKATHON • AGRI-MARKETPLACE",
+    "heroTitle": "Sell Smart. Keep Every Rupee You Earn.",
+    "heroSubtitle": "Stop guessing mandi rates. Sakti Sahayak compares live prices, transport costs & mandi fees across markets to show your true take-home profit before you load the truck.",
+    "farmerCta": "I'm a Farmer / FPO",
+    "buyerCta": "I'm a Verified Buyer",
+    "howTitle": "From Harvest to Escrow Payout in 4 Steps",
+    "trustTitle": "Zero Fake Bids. 100% Verified Mandi Buyers."
+  },
+  "dashboard": {
+    "title": "Namaste, Rameshappa",
+    "subtitle": "Your Kolar & Bengaluru mandi command desk",
+    "activeLots": "Active Lots",
+    "priceAlerts": "Live Price Alerts",
+    "bestMarketNow": "Top Recommended Market Today"
+  }
+}
